@@ -13,9 +13,9 @@ var snakeBody = [];
 var setIntervalId;
 var gameOver;
 
-var gameOverSound = new Audio("/Sounds/gameOver.mp3");
-var turnSound = new Audio("/Sounds/turn.mp3");
-var eat = new Audio("/Sounds/eat.mp3");
+var gameOverSound = new Audio("./Sounds/gameOver.mp3");
+var turnSound = new Audio("./Sounds/turn.mp3");
+var eat = new Audio("./Sounds/eat.mp3");
 
 var keys = document.querySelectorAll(".key");
 
