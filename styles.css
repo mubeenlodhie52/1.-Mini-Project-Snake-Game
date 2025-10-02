@@ -36,10 +36,10 @@ body {
   border-radius: 50%;
 }
 .snake-head {
-  background-color: purple;
+  background-color: orange;
 }
 #div0 {
-  background-color: black;
+  background-color: orangered;
 }
 .btn {
   width: 200px;
